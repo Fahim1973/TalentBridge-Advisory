@@ -1,6 +1,6 @@
 # TalentBridge Advisory — Talent Acquisition AI Prompt Library
 
-## Assessment 1 | Generative AI for Business
+## Overview
 
 **Business field:** Talent Acquisition / Recruitment Consultancy  
 **Business:** TalentBridge Advisory  
